@@ -6,6 +6,11 @@ MCP (Model Context Protocol) server deployed as an AWS Lambda behind API Gateway
 
 To deploy to the staging workspace:
 
+
+`npm install`
+
+Commit everything and push. nothing should be unstaged or unpushed or uncommited.
+
 ```bash
 npm run build
 hereya deploy -w {{deployWorkspace}}
@@ -13,7 +18,7 @@ hereya deploy -w {{deployWorkspace}}
 
 This builds the project (UI + server) and runs `hereya deploy` targeting the `{{deployWorkspace}}` workspace.
 
-After each successful deployment, tell the user to add the MCP server as a connector in Claude Desktop using the URL `https://<customDomain>/mcp` (use the actual `customDomain` value from `hereyaconfig/hereyavars/aws--mcp-lambda.yaml`). If this is an update to an existing deployment, tell them to disconnect and reconnect the connector.
+After each successful deployment, tell the user to add the MCP server as a connector in Claude Desktop using the URL `https://<customDomain>/mcp` (use the actual `customDomain` value from `hereyaconfig/hereyavars/aws--mcp-lambda.yaml`) and then connect (oauth through hereya account). The user is probably not technical, so no technical mumbo jumbo. If this is an update to an existing deployment, tell them to disconnect and reconnect the connector.
 
 
 ## Quick commands
