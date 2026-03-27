@@ -1,0 +1,6 @@
+corsAllowOrigins: "*"
+autoDeleteObjects: "true"
+
+---
+profile: staging
+autoDeleteObjects: "false"

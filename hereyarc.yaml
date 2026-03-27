@@ -1,0 +1,5 @@
+name: hereya/task-manager-template
+version: 0.1.0
+description: Task Manager MCP server template with CodeCommit
+iac: cdk
+infra: aws

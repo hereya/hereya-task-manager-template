@@ -1,0 +1,8 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.registerTools = registerTools;
+const tasks_js_1 = require("./tasks.js");
+function registerTools(server) {
+    (0, tasks_js_1.registerTaskTools)(server);
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiaW5kZXguanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJpbmRleC50cyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiOztBQUdBLHNDQUVDO0FBSkQseUNBQStDO0FBRS9DLFNBQWdCLGFBQWEsQ0FBQyxNQUFpQjtJQUM3QyxJQUFBLDRCQUFpQixFQUFDLE1BQU0sQ0FBQyxDQUFDO0FBQzVCLENBQUMiLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgdHlwZSB7IE1jcFNlcnZlciB9IGZyb20gXCJAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL3NlcnZlci9tY3AuanNcIjtcbmltcG9ydCB7IHJlZ2lzdGVyVGFza1Rvb2xzIH0gZnJvbSBcIi4vdGFza3MuanNcIjtcblxuZXhwb3J0IGZ1bmN0aW9uIHJlZ2lzdGVyVG9vbHMoc2VydmVyOiBNY3BTZXJ2ZXIpIHtcbiAgcmVnaXN0ZXJUYXNrVG9vbHMoc2VydmVyKTtcbn1cbiJdfQ==

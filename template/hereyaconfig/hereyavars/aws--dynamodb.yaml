@@ -1,0 +1,3 @@
+partitionKeyName: userId
+sortKeyName: taskId
+autoDelete: "true"
